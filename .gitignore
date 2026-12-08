@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+._*
+
+# Dropbox / Google Drive metadata
+.dropbox.attr
+.dropbox
+Icon?
+
+# Editor backups
+*~
+*.swp
